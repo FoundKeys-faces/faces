@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 11:23",
+  "updated": "2026-12-07 14:21",
   "team": [
     {
       "name": "David Johnstone",
@@ -32,15 +32,15 @@
       "photoId": "5f0c4f8c1ddefa02797aabd03e3e56d1"
     },
     {
-      "name": "Brook Neale",
-      "title": "Gifter",
-      "photo": "",
-      "photoId": ""
-    },
-    {
       "name": "Blessing Zidyarukwa",
       "title": "Gifter",
       "photo": "https://raw.githubusercontent.com/FoundKeys-faces/faces/main/site/assoc/team/blessing-zidyarukwa.png",
+      "photoId": ""
+    },
+    {
+      "name": "Brook Neale",
+      "title": "Gifter",
+      "photo": "",
       "photoId": ""
     }
   ]
