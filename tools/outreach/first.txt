@@ -1,0 +1,25 @@
+{{DEAR}}
+
+I'd like to send you a sample gift: a FoundKeys keyring and a FoundWallet card in solid polished metal, together retailing at £59. Each carries its own unique code, ready for you to activate, with lifetime worldwide retrieval.
+
+Here's how yours would look, laser engraved with the {{VENUE}} logo: {{PIC_URL}}
+
+There's nothing to pay. If you'd like it, simply reply yes and we'll post your gift to:
+
+{{ADDR_TEXT}}
+
+Best wishes,
+David
+
+David Johnstone
+Director
+M 07984 381505
+O 01764 363 888
+E david@foundkeys.co
+W foundkeys.co | foundwallet.co
+A 50 East High Street, Crieff, PH7 3HZ, Scotland
+
+Put your brand in their pocket for life.
+
+FoundKeys and FoundWallet are trading names of FH Global LLP (OC375730).
+If you'd rather not hear from me, just reply and let me know.
