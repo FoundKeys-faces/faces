@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 14:21",
+  "updated": "2026-12-18 08:22",
   "team": [
     {
       "name": "David Johnstone",
@@ -40,7 +40,7 @@
     {
       "name": "Brook Neale",
       "title": "Gifter",
-      "photo": "",
+      "photo": "https://raw.githubusercontent.com/FoundKeys-faces/faces/main/site/assoc/team/brook-neale.png",
       "photoId": ""
     }
   ]
