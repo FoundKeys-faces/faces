@@ -1,10 +1,12 @@
 {{DEAR}}
 
-I'd like to send you a sample gift: a FoundKeys keyring and a FoundWallet card in solid polished metal, together retailing at £59. Each carries its own unique code, ready for you to activate, with lifetime worldwide retrieval.
+I'd like to send you a sample gift: a FoundKeys keyring and a FoundWallet card in solid polished metal, together retailing at £59, both with lifetime worldwide retrieval.
+
+Venues offer them to their corporate and private event clients. Your clients pay from £10 + VAT a gift, and you keep 30%.
 
 Here's how yours would look, laser engraved with the {{VENUE}} logo: {{PIC_URL}}
 
-There's nothing to pay. If you'd like it, simply reply yes and we'll post your gift to:
+There's nothing to pay. Simply reply yes and we'll post it to:
 
 {{ADDR_TEXT}}
 
